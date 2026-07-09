@@ -7,11 +7,11 @@ import org.springframework.web.reactive.function.client.WebClientResponseExcepti
 import org.springframework.web.server.ServerWebExchange;
 import reactor.core.publisher.Mono;
 
-@RestControllerAdvice
-public class JwtValidationException {
-  @ExceptionHandler(WebClientResponseException.Unauthorized.class)
-  public Mono<Void> handleUnauthorizedException(ServerWebExchange exchange){
-    exchange.getResponse().setStatusCode(HttpStatus.UNAUTHORIZED);
-    return exchange.getResponse().setComplete();
-  }
-}
+//@RestControllerAdvice
+//public class JwtValidationException {
+//  @ExceptionHandler(WebClientResponseException.Unauthorized.class)
+//  public Mono<Void> handleUnauthorizedException(ServerWebExchange exchange){
+////    exchange.getResponse().setStatusCode(HttpStatus.UNAUTHORIZED);
+////    return exchange.getResponse().setComplete();
+//  }
+//}
